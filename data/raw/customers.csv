@@ -1,0 +1,76 @@
+customer_id,name,age,gender,city,churn_flag
+C001,Maria Silva Santos,34,F,São Paulo,0
+C002,João Pedro Oliveira,28,M,Rio de Janeiro,0
+C003,Ana Carolina Ferreira,45,F,Belo Horizonte,1
+C004,Carlos Eduardo Lima,52,M,Salvador,0
+C005,Juliana Costa Pereira,29,F,Fortaleza,0
+C006,Roberto Almeida Souza,38,M,Brasília,0
+C007,Patricia Rodrigues,41,F,Curitiba,1
+C008,Fernando Barbosa,33,M,Recife,0
+C009,Camila Nunes,26,F,Porto Alegre,0
+C010,Diego Santos,31,M,Manaus,0
+C011,Larissa Cardoso,24,F,Goiânia,0
+C012,Marcelo Vieira,47,M,Belém,1
+C013,Rafaela Costa,36,F,São Luís,0
+C014,Thiago Martins,42,M,Campo Grande,0
+C015,Isabela Rocha,39,F,João Pessoa,0
+C016,Leonardo Dias,30,M,Teresina,0
+C017,Gabriela Freitas,27,F,Aracaju,1
+C018,André Lopes,44,M,Maceió,0
+C019,Beatriz Carvalho,32,F,Natal,0
+C020,Rodrigo Andrade,35,M,Cuiabá,0
+C021,Vanessa Moreira,43,F,Vitória,0
+C022,Bruno Teixeira,37,M,Florianópolis,1
+C023,Priscila Gomes,25,F,Palmas,0
+C024,Eduardo Ribeiro,48,M,Boa Vista,0
+C025,Amanda Santos,33,F,Rio Branco,0
+C026,Gustavo Silva,40,M,Macapá,0
+C027,Natália Mendes,28,F,São Paulo,0
+C028,Felipe Costa,46,M,Rio de Janeiro,1
+C029,Carla Ferreira,35,F,Belo Horizonte,0
+C030,Henrique Lima,31,M,Salvador,0
+C031,Daniela Pereira,29,F,Fortaleza,0
+C032,Lucas Souza,39,M,Brasília,0
+C033,Mariana Rodrigues,26,F,Curitiba,0
+C034,Rafael Barbosa,41,M,Recife,1
+C035,Tatiana Nunes,34,F,Porto Alegre,0
+C036,Vinicius Santos,27,M,Manaus,0
+C037,Fernanda Cardoso,45,F,Goiânia,0
+C038,Alexandre Vieira,38,M,Belém,0
+C039,Carolina Costa,32,F,São Luís,1
+C040,Guilherme Martins,36,M,Campo Grande,0
+C041,Renata Rocha,30,F,João Pessoa,0
+C042,Matheus Dias,43,M,Teresina,0
+C043,Letícia Freitas,37,F,Aracaju,0
+C044,Paulo Lopes,29,M,Maceió,0
+C045,Adriana Carvalho,42,F,Natal,1
+C046,Fábio Andrade,33,M,Cuiabá,0
+C047,Simone Moreira,28,F,Vitória,0
+C048,Ricardo Teixeira,44,M,Florianópolis,0
+C049,Cristina Gomes,35,F,Palmas,0
+C050,Marcio Ribeiro,40,M,Boa Vista,0
+C051,Eliana Santos,31,F,Rio Branco,1
+C052,Sérgio Silva,47,M,Macapá,0
+C053,Aline Mendes,24,F,São Paulo,0
+C054,Flávio Costa,38,M,Rio de Janeiro,0
+C055,Mônica Ferreira,41,F,Belo Horizonte,0
+C056,César Lima,33,M,Salvador,1
+C057,Luciana Pereira,26,F,Fortaleza,0
+C058,Leandro Souza,45,M,Brasília,0
+C059,Sandra Rodrigues,39,F,Curitiba,0
+C060,Otávio Barbosa,32,M,Recife,0
+C061,Viviane Nunes,27,F,Porto Alegre,0
+C062,Jéssica Santos,35,F,Manaus,1
+C063,Ronaldo Cardoso,42,M,Goiânia,0
+C064,Bianca Vieira,30,F,Belém,0
+C065,Wagner Costa,46,M,São Luís,0
+C066,Denise Martins,34,F,Campo Grande,0
+C067,Cláudio Rocha,37,M,João Pessoa,1
+C068,Silvia Dias,28,F,Teresina,0
+C069,Edson Freitas,41,M,Aracaju,0
+C070,Patrícia Lopes,33,F,Maceió,0
+C071,José Carvalho,48,M,Natal,0
+C072,Marta Andrade,36,F,Cuiabá,1
+C073,Alex Moreira,29,M,Vitória,0
+C074,Rosana Teixeira,43,F,Florianópolis,0
+C075,Ivan Gomes,31,M,Palmas,0
